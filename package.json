@@ -13,17 +13,18 @@
 	"keywords": [],
 	"author": "",
 	"license": "ISC",
+	"engines": {
+		"node": ">=24"
+	},
 	"dependencies": {
-		"atob": "^2.1.2",
-		"axios": "^1.7.7",
+		"axios": "^1.22.0",
 		"axios-retry": "^4.5.0",
-		"node-gzip": "^1.1.2",
-		"typescript": "^5.9.3",
-		"uuid": "^9.0.1"
+		"uuid": "^14.0.3"
 	},
 	"devDependencies": {
-		"@types/node": "^20.11.16",
-		"rimraf": "^5.0.5"
+		"@types/node": "^24.19.4",
+		"rimraf": "^6.1.4",
+		"typescript": "~6.0.3"
 	},
 	"spinalDependencies": {
 		"spinal-core-connectorjs_type": "spinal-core-connectorjs_type",

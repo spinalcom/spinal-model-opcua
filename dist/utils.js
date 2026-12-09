@@ -1,4 +1,7 @@
 "use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
 Object.defineProperty(exports, "__esModule", { value: true });
 exports._formatNetwork = _formatNetwork;
 exports._formatServer = _formatServer;
@@ -6,8 +9,8 @@ exports.convertToBase64 = convertToBase64;
 exports.getPathData = getPathData;
 exports.waitModelReady = waitModelReady;
 exports.loadPtr = loadPtr;
-const axios_1 = require("axios");
-const axios_retry_1 = require("axios-retry");
+const axios_1 = __importDefault(require("axios"));
+const axios_retry_1 = __importDefault(require("axios-retry"));
 function _formatNetwork(network) {
     network.gateways = network.gateways.map(el => _formatServer(el));
     return network;
