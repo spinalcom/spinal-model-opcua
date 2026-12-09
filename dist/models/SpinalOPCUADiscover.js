@@ -7,6 +7,7 @@ const utils_1 = require("../utils");
 const spinal_connector_service_1 = require("spinal-connector-service");
 class SpinalOPCUADiscoverModel extends spinal_connector_service_1.SpinalDiscover {
     constructor(graph, context, organ, network) {
+        // spinal-connector-service types organ as a SpinalNode but only keeps it in a Pbr: the organ model fits.
         super(graph, context, organ);
         if (!graph || !context || !organ || !network)
             return;
